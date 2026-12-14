@@ -1,0 +1,25 @@
+{
+  "name": "Toba Energi Nusajaya",
+  "short_name": "TEN Electric",
+  "description": "Jasa pemasangan panel surya (PLTS) end-to-end untuk rumah, bisnis, dan industri di Jabodetabek & Indonesia.",
+  "lang": "id",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#004d66",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
